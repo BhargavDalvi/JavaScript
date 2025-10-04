@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(80, 79, 79);
+        }
+        form{
+            background-color: rgb(247, 246, 246);
+            text-align: center;
+            padding: 25px;
+            margin: auto;
+            border: 10px;
+            max-width: 350px;
+            border-radius: 10px;
+            
+        }
+        #textbox{
+            text-align: center;
+            width: auto;
+            font-size: medium;
+        }
+        button{
+            cursor: pointer;
+
+        }
+        button:hover{
+            background-color: rgb(208, 228, 213);
+        }
+      
+
+        h1{
+            color: cornflowerblue;
+            padding: auto;
+            border: 0cap;
+            border-radius: 1px;
+        }
+        button{
+            font-size: medium;
+            padding: auto;
+            border-radius: 10px;
+        }
+        #result{
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <h1>Temperature Conversion</h1>
+        <input type="number " id="textbox" value="" ><br><br>
+
+        <input type="radio" id="toFahrenheit" name="unit">
+        <label for="toFahrenheit">Celcius --> Fahrenheit</label><br><br>
+
+         <input type="radio" id="toCelcius" name="unit">
+        <label for="toCelcius">Fahrenheit --> Celcius</label><br><br>
+
+        <button type="button" onclick="convert()">Convert</button>
+
+        <p id="result">select a unit </p>
+
+    </form>
+    <script src="index.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            border: oklab(lightness 0.5 0.5);
+            border: #5f5e5e;
+            border-color: #696868;
+
+        }
+        button{
+            padding: 8px 16px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: none;
+            background-color: hsl(211, 87%, 64%);
+            color: white;
+            cursor: pointer;
+            border: oklab(lightness 0.5 0.5);
+            border: #f4f4f4;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-family: Arial, sans-serif;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            outline: none;
+            border: none;
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            -o-user-select: none;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+            will-change: transform;
+            perspective: 1000px;
+            backface-visibility: hidden;
+            transform-style: preserve-3d;
+            animation: ease-in-out 0.3s;
+            letter-spacing: 1.5px;
+            
+        }
+        button:hover{
+            background-color: hsl(211, 87%, 54%);
+        }
+
+    </style>
+</head>
+
+<body>
+    <input type="checkbox" id="myCheckBox" name="card">
+    <label for="myCheckBox">Subscribe</label> <br/>
+    <input type="radio" id="visaBtn" value="Visa" name="card" >
+    <label for="visaBtn"> Visa </label><br/>
+    <input type="radio" id="masterCardBtn" value="MasterCard" name="card">
+    <label for="masterCardBtn"> MasterCard </label><br/>
+    <input type="radio" id="amexBtn" value="AmexCard" name="card">
+    <label for="amexBtn"> AmexCard </label><br/>
+    <input type="radio" id="paypalBtn" value="Paypal" name="card">
+    <label for="paypalBtn"> Paypal </label><br/>
+    <br/>
+    <button id="mysubmit" type="mysubmit" >Submit</button>
+
+    <p id="subResult"></p>
+    <p id="paymentResult"></p>
+
+
+
+    <script src="Index.js"> </script>
+
+    
+</body>
+</html>
